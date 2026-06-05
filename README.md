@@ -51,22 +51,10 @@ On macOS or Linux, compile the project with:
 g++ snake100.cpp -o snake100 -lSDL2
 ```
 
-Or use the included Makefile:
-
-```bash
-make
-```
-
 ## How to run
 
 ```bash
 ./snake100
-```
-
-or:
-
-```bash
-make run
 ```
 
 ## What I learned
