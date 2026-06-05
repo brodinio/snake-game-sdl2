@@ -1,0 +1,7 @@
+snake100
+*.o
+*.out
+.DS_Store
+.vscode/
+.idea/
+settings.json
